@@ -5,7 +5,7 @@
 　　　　　　　　　　　　　　　　　　　　𓏲ּ𝄢
 
 
- I am hoyoverse BIGGEST fan 　 　　　　✧ 　 　　 　Discord user : sfuhthia　 　<img width="73" height="68" alt="🎀 (2)" src="https://github.com/user-attachments/assets/a17105ab-7e7f-45a8-9650-2b4ee4357202" />
+ I am project sekai BIGGEST fan 　 　　　　✧ 　 　　 　Discord user : sfuhthia　 　<img width="73" height="68" alt="🎀 (2)" src="https://github.com/user-attachments/assets/a17105ab-7e7f-45a8-9650-2b4ee4357202" />
 
 
 
